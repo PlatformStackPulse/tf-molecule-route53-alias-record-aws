@@ -56,7 +56,7 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_record"></a> [record](#module\_record) | git::https://github.com/PlatformStackPulse/tf-atom-route53-record-aws.git | 03611a6020bfac6dea77e0b158471cdab6411d69 |
+| <a name="module_record"></a> [record](#module\_record) | git::https://github.com/PlatformStackPulse/tf-atom-route53-record-aws.git | e83e2ca |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources
