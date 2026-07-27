@@ -1,6 +1,21 @@
 # Changelog
 
 
+<a name="v1.1.1-fix-ci-docs-drift.7"></a>
+## [v1.1.1-fix-ci-docs-drift.7](https://github.com/PlatformStackPulse/Terraform-module-base-template/compare/v1.0.1-feat-implement-molecule.2...v1.1.1-fix-ci-docs-drift.7) (2026-07-27)
+
+### Bug Fixes
+
+- pass is_alias=true and update atom ref to e83e2ca ([e59dbf9](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/e59dbf9e7bfe64377973107c57b3e021208ab8be))
+- update atom ref to fix alias record ttl/records conflict ([d4fb3da](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/d4fb3da670eb5db7910978f4d2a2b0af1c7d736a))
+
+### Documentation
+
+- regenerate README with terraform-docs v0.19.0 ([0071392](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/0071392feb36d3f54efe305af00a3819e06876fc))
+- **changelog:** update CHANGELOG.md [skip ci] ([1837021](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/183702142a020748363c302ccd4305c919b28247))
+- **changelog:** update CHANGELOG.md [skip ci] ([966f511](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/966f511a7ae0e33cf321f3f2819bce7e32d80734))
+
+
 <a name="v1.0.1-feat-implement-molecule.2"></a>
 ## [v1.0.1-feat-implement-molecule.2](https://github.com/PlatformStackPulse/Terraform-module-base-template/compare/v1.1.0...v1.0.1-feat-implement-molecule.2) (2026-05-27)
 
