@@ -17,13 +17,13 @@ Terraform molecule that creates a Route53 **alias A record** pointing a domain n
 - **Target health evaluation** — exposes `evaluate_target_health` (default `true`) to control Route53 health-check-aware routing.
 - **tf-label context chaining** — full [tf-label](https://github.com/PlatformStackPulse/tf-label) interface (`namespace`, `environment`, `stage`, `name`, `attributes`, `tags`, `context`, …) for consistent naming and tagging.
 - **Enable/disable switch** — set `enabled = false` (directly or via `context`) to create no resources while keeping the module in the configuration.
-- **SHA-pinned atom source** — the underlying record atom is pinned to an immutable commit for reproducible builds.
+- **Tag-pinned atom source** — the underlying record atom is pinned to a release tag for reproducible builds.
 
 ## Usage
 
 ```hcl
 module "dns" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-route53-alias-record-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-route53-alias-record-aws.git?ref=v1.1.2"
 
   namespace   = "psp"
   environment = "prod"
@@ -56,7 +56,7 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_record"></a> [record](#module\_record) | git::https://github.com/PlatformStackPulse/tf-atom-route53-record-aws.git | e83e2ca |
+| <a name="module_record"></a> [record](#module\_record) | git::https://github.com/PlatformStackPulse/tf-atom-route53-record-aws.git | v1.1.2 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources

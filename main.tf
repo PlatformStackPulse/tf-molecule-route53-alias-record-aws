@@ -1,6 +1,6 @@
 # Molecule: Route53 Alias Record
 module "record" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-route53-record-aws.git?ref=e83e2ca"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-route53-record-aws.git?ref=v1.1.2"
 
   context                = module.this.context
   zone_id                = var.zone_id
